@@ -1,4 +1,5 @@
-C:\Users\SAMARJEET\Downloads\screencapture-file-C-Users-SAMARJEET-Downloads-StyleNest-Ecommerce-Capstone-web-dev-StyleNest-Ecommerce-Capstone-web-dev-index-html-2026-12-03-11_23_00.png
+
+<img width="2561" height="6743" alt="screencapture-file-C-Users-SAMARJEET-Downloads-StyleNest-Ecommerce-Capstone-web-dev-StyleNest-Ecommerce-Capstone-web-dev-index-html-2026-12-03-11_23_00" src="https://github.com/user-attachments/assets/fc5c8bb6-9416-4dd2-874f-e0bb86e64c15" />
 # StyleNest — E-commerce Store Capstone
 
 ## Theme
